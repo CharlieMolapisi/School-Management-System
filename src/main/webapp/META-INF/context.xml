@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+
+    <Resource
+            name="jdbc/AWDAssignment5DS"
+            auth="Container"
+            type="javax.sql.DataSource"
+            factory="org.apache.tomcat.dbcp.dbcp2.BasicDataSourceFactory"
+            username="root"
+            password="MarikaSexyasf21$"
+            driverClassName="com.mysql.cj.jdbc.Driver"
+            url="jdbc:mysql://localhost:3306/awdassignment_db?useSSL=false&amp;allowPublicKeyRetrieval=true&amp;serverTimezone=UTC"
+            maxTotal="20"
+            maxIdle="10"
+            minIdle="3"
+            maxWaitMillis="10000"
+            testOnBorrow="true"
+            validationQuery="SELECT 1"
+    />
+</Context>
